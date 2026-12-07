@@ -1,0 +1,29 @@
+name: VectoSpec Verify
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    # Run automatically on public repositories; on private repositories run manually to preserve Actions minutes.
+    if: github.event.repository.private == false || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run local stdlib test suite
+        run: python -B -m unittest discover -s tests -v
+      - name: Check Node template script syntax
+        run: node --check templates/scripts/check-size.mjs

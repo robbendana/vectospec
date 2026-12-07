@@ -1,0 +1,14 @@
+# Private state and credentials
+.env*
+!.env.example
+credentials/
+*.key
+*.pem
+
+# Generated copies and local archives
+/_archive/
+/vectospec-v*/
+/vectospec-v*.zip
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,36 @@
+# Copy to .github/workflows/check.yml. Adjust paths and commands.
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: ruff format --check .
+      - run: ruff check .
+      - run: mypy .
+      - run: pytest --cov --cov-fail-under=80
+      - run: python scripts/check_size.py
+      # R0 must supply these scripts; CLI/content projects use their documented
+      # end-to-end or deliverable checks instead of browser tests.
+      - run: python scripts/e2e.py
+      - run: python scripts/build.py
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pip-audit bandit semgrep
+      - run: pip-audit -r requirements.txt
+      - run: bandit -r . -x ./tests -ll
+      - run: semgrep scan --config auto --error --severity ERROR
