@@ -1,9 +1,9 @@
 # VectoSpec changelog
 
-## 4.0 (2026-12): VectoSpec rebrand, Express/Full tracks, and SMB workflows
+## 4.0 (2026-12): VectoSpec rebrand, Express/Full modes, and SMB workflows
 
 ### Added
-- **Express vs. Full tracks:** Small prototypes and single-session builds can use the lightweight Express track, while multi-release apps, backends, and team tools run on the Full track with full gates and reports.
+- **Express vs. Full modes:** Small prototypes and single-session builds can use the lightweight Express Mode, while multi-release apps, backends, and team tools run on Full Mode with full gates and reports.
 - **60-second setup guides:** Clear, tool-specific setup instructions for Claude Code, Codex, Antigravity, VS Code/Copilot, T3 Code, and JetBrains.
 - **Expanded behavior evals:** Grew the evaluation suite to 36 real-world SMB scenarios covering intake, scope control, debugging discipline, security boundaries, and cross-tool handoffs.
 - **Outcome batching & bounded recovery:** Related same-release task cards can share a bounded final batch gate under clear file, security, and done-check rules. Failed broad checks require bounded read-only diagnosis before retrying, with cumulative limits (`standard` 3, `strict` 2, `expert` 5) and no counter resets.

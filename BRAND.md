@@ -18,7 +18,7 @@ Click any download link below to open or save the standalone file in `assets/`.
 | **Wordmark Lockup (Light)** | White slides, blogs, Notion pages, print docs | Vector SVG | [`vectospec-wordmark-light.svg`](assets/vectospec-wordmark-light.svg) |
 | **High-Res Square Icon** | Social posts, thumbnails, app stores | High-Res JPG | [`vectospec-logo.jpg`](assets/vectospec-logo.jpg) |
 | **Hero Architecture Banner** | Blog headers, launch posts, GitHub previews | High-Res JPG (16:9) | [`vectospec-hero.jpg`](assets/vectospec-hero.jpg) |
-| **Workflow Comparison** | Contrast slides: Vibe Coding vs. 4-Gate Track | High-Res JPG (16:9) | [`vectospec-comparison.jpg`](assets/vectospec-comparison.jpg) |
+| **Workflow Comparison** | Contrast slides: Vibe Coding vs. 4-Gate Mode | High-Res JPG (16:9) | [`vectospec-comparison.jpg`](assets/vectospec-comparison.jpg) |
 | **Full Brand Sheet** | Quick palette and token reference card | High-Res JPG (16:9) | [`vectospec-brand-kit.jpg`](assets/vectospec-brand-kit.jpg) |
 
 <p align="center">

@@ -9,13 +9,13 @@ The owner gives intent and approval. Build, verify, and ship within these guardr
 ## 1. Start every session like this
 
 1. **Find the project folder.** If the owner didn't name one, ask (one project per folder).
-2. **Pick the right track (Express vs. Full):**
-   - **Full Track:** Use whenever `docs/STATUS.md` exists, OR the build has a backend, database, user data, logins, paid APIs, payments, bots, scheduled jobs, external integrations, or multiple sessions.
-   - **Express Track:** When there is no `docs/STATUS.md` AND the request is a single-page static site, landing page, prototype, or one-off local script with no backend, logins, or external writes, skip the `docs/` scaffold. Confirm the 1-sentence goal, enforce **Hard Stops** (section 4) and **Standards** (section 7), run local checks, and report with section 8. Adding logins, data, payments, or external actions later triggers `change_request` to Full Track.
+2. **Pick the right mode (Express Mode vs. Full Mode):**
+   - **Full Mode:** Use whenever `docs/STATUS.md` exists, OR the build has a backend, database, user data, logins, paid APIs, payments, bots, scheduled jobs, external integrations, or multiple sessions.
+   - **Express Mode:** When there is no `docs/STATUS.md` AND the request is a single-page static site, landing page, prototype, or one-off local script with no backend, logins, or external writes, skip the `docs/` scaffold. Confirm the 1-sentence goal, enforce **Hard Stops** (section 4) and **Standards** (section 7), run local checks, and report with section 8. Adding logins, data, payments, or external actions later triggers `change_request` to Full Mode.
 3. **If `docs/STATUS.md` exists:** read it and `AGENTS.md`.
    - **Heal first** (Mode A): run `python tools/doctor.py . --heal` (before R0: `python "<vectospec>/tools/doctor.py" "<project>" --heal`). Fixes touching code, scope, security, or data aren't healing; report them.
    - Resume from STATUS `next:` across any tool (Claude Code, Codex, Antigravity, VS Code, T3 Code, JetBrains).
-4. **If `docs/STATUS.md` doesn't exist (Full Track):** go to `stages/1-define.md`.
+4. **If `docs/STATUS.md` doesn't exist (Full Mode):** go to `stages/1-define.md`.
 5. **Say in one line:** track, mode, tier, and next step.
 
 **Mode:** **A** edit files + run commands (preferred) · **B** edit files only (owner runs commands) · **C** chat only (output whole files + batched commands).
@@ -47,7 +47,7 @@ Set owner-selected `tier:` in STATUS.
 | 3 Build | `stages/3-build.md` | R0 setup, then per release: task loop, release gate, reports | **G3: "Release N works for you?"** |
 | 4 Launch | `stages/4-launch.md` | Audit, deploy, distribution, run guide, audit pack | **G4: "Go live?"** |
 
-Full Track projects keep `docs/STATUS.md`, `docs/decisions.md`, and `docs/reports/`. At **autonomy 3**, G1 and G2 merge.
+Full Mode projects keep `docs/STATUS.md`, `docs/decisions.md`, and `docs/reports/`. At **autonomy 3**, G1 and G2 merge.
 
 ## 4. Autonomy and hard stops
 
@@ -90,7 +90,7 @@ Announce the route. **Delegate** reviews to a read-only sub-agent with listed in
 
 | Owner says or event | Playbook |
 | --- | --- |
-| New idea / existing code | `stages/1-define.md` (`intake.md` or `codebase-review.md`), or Express Track |
+| New idea / existing code | `stages/1-define.md` (`intake.md` or `codebase-review.md`), or Express Mode |
 | "Continue", "go", "pick up where <AI> left off" | Build loop or current stage |
 | "Approved" at a gate | Record in STATUS, start next stage/release |
 | Changes to unapproved gate proposal | Revise (`gate_revise`); no approval recorded |

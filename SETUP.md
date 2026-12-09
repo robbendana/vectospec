@@ -1,6 +1,6 @@
 # 60-Second Setup Guide
 
-Plug VectoSpec into your AI coding tools once. After that, ask to build, plan, continue, or ship a project in plain English, and your agent follows the tracks automatically.
+Plug VectoSpec into your AI coding tools once. After that, ask to build, plan, continue, or ship a project in plain English, and your agent picks Express Mode or Full Mode automatically.
 
 ### Zero-Terminal Setup (Recommended)
 

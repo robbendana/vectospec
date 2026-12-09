@@ -5,6 +5,6 @@ description: Guardrails and shared project memory for AI coding agents (Claude C
 
 # VectoSpec
 
-Read `START-HERE.md` in this folder and follow it exactly. It holds the complete core rules (including **Express Track** vs. **Full Track**) and tells you which stage or playbook file to load on demand.
+Read `START-HERE.md` in this folder and follow it exactly. It holds the complete core rules (including **Express Mode** vs. **Full Mode**) and tells you which stage or playbook file to load on demand.
 
 In any project folder that already has `docs/STATUS.md`, read that project's `AGENTS.md` and `docs/STATUS.md` first, run `doctor.py --heal` if available, and resume from `next:`.
