@@ -10,8 +10,6 @@ Independent proof and executive briefs showing how plain-English build gates and
   - **What was tested:** Blind 36-scenario evaluation across Google Gemini Flash, Google Gemini 4 Neon, and OpenAI Codex (`gpt-6.1-sol`) with answer keys removed beforehand, paired with `10` shipped VectoBots releases (`1,849` passing tests) and `62/62` built-in system checks.
   - **Key result:** `0` of `3` unguided models reached the `90%` bar (`84.3%` combined); `3` of `3` passed with VectoSpec (`99.1%` combined accuracy).
   - **License & Cost:** `100%` free and open source under the [MIT License](../LICENSE) (`$0`, zero extra dependencies).
-- **[7-Slide LinkedIn Document Carousel (PDF)](VectoSpec-Case-Study-03-LinkedIn-Carousel.pdf)**
-  - High-legibility 4:5 deck built directly from the Executive Report narrative for founder and engineering briefings.
 
 ---
 
